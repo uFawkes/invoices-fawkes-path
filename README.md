@@ -51,3 +51,4 @@ argocd app get invoices-fawkes-path-prod
 - Metrics: the `invoices-fawkes-path` dashboard in your platform's Grafana
 - Logs: Grafana's Explore view, with the Loki data source
 - Traces: Grafana's Explore view, with the Tempo data source
+Changed by a developer.
