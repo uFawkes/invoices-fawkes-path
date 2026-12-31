@@ -39,6 +39,7 @@ def test_info():
     data = response.json()
     assert data["service"] == SERVICE
     assert data["version"] == "0.1.7"
+    assert data["description"] == "Invoices service on the Fawkes golden path"
 
 
 @pytest.mark.unit

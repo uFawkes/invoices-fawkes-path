@@ -162,7 +162,7 @@ async def info() -> dict:
     return {
         "service": "invoices-fawkes-path",
         "version": __version__,
-        "description": "invoices-fawkes-path",
+        "description": "Invoices service on the Fawkes golden path",
     }
 
 
